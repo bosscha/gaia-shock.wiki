@@ -1,4 +1,5 @@
 * [Requirements](Requirements)
-* Install
-* Quickstart
-* Configuration file for EXTRA
+* [Install](Install)
+* [Quickstart](Quickstart)
+* [Configuration file for EXTRA](Configuration)
+* [Issues]Issues
