@@ -2,4 +2,4 @@
 * [Install](Install)
 * [Quickstart](Quickstart)
 * [Configuration file for EXTRA](Configuration)
-* [Issues]Issues
+* [Issues](Issues)
