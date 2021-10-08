@@ -1,0 +1,1 @@
+Configuration fields used by Extra for the extraction of stellar clusters. Extraction with and without optimization use the same configuration file.
