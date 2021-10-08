@@ -8,7 +8,7 @@
 > git clone https://github.com/bosscha/gaia-shock run
 
 
-**Install julia**. Go there: [julia](https://julialang.org/downloads/) . The module was tested up to julia version 1.6.2
+**Install julia**. Go there: [julia](https://julialang.org/downloads/) . **Extra** was tested up to julia version 1.6.2
 > sudo apt install julia
 
 
