@@ -7,10 +7,6 @@
 **Clone the gaia-shock project**
 > git clone https://github.com/bosscha/gaia-shock run <br/>
 
-If you use another name for your repository add a symbolic link : <br/>
-> ln -s your_name run
-
-
 **Install julia**. Go there: [julia](https://julialang.org/downloads/) . **Extra** was tested up to julia version 1.6.2
 > sudo apt install julia
 
