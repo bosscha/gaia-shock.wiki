@@ -12,3 +12,7 @@ getgaia is a wrapper to download easily GAIA data using sky coordinates (RA, Dec
 
 To extract the stellar clusters towards NGC 2682 (off-centered for testing) we use the votable included in the Extra package.
 > extra $GAIA_ROOT/run/notebooks/data/ngc2682.vot -o
+
+
+If you want to download the GAIA data (EDR3) in a conesearch of 3 degrees towards NGC 188 you can do:
+> getgaia -f "NGC188" --resolv --fov 3
