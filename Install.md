@@ -6,6 +6,7 @@
 
 **Clone the gaia-shock project**
 > git clone https://github.com/bosscha/gaia-shock run <br/>
+
 If you use another name for your repository add a symbolic link : <br/>
 > ln -s your_name run
 
