@@ -2,6 +2,7 @@
 
 **Create main directory**, gaia e.g. and cd there.
 > mkdir gaia ; cd gaia
+> export GAIA_ROOT=$(pwd)
 
 
 **Clone the gaia-shock project**
@@ -16,10 +17,6 @@
 > pip3 install matplotlib <br/>
 > pip3 install astroquery <br/>
 > pip3 install scipy <br/>
-
-
-**Setup the environment variable**
-> export GAIA_ROOT= /home/stephane/gaia
 
 **Go to GAIA_ROOT**
 > cd $GAIA_ROOT
