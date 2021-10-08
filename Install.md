@@ -18,9 +18,6 @@
 > pip3 install astroquery <br/>
 > pip3 install scipy <br/>
 
-**Go to GAIA_ROOT**
-> cd $GAIA_ROOT
-
 **Install the julia packages** for Extra:
 > julia $GAIA_ROOT/run/src/install.jl
 
