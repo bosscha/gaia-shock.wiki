@@ -1,5 +1,14 @@
 Once you have [installed the Extra package](Install) you can test it on a votable included in the package towards the **open cluster NGC 2682**
 
 It can be very handy to create aliases:
-> alias getgaia='julia /home/stephane/Science/GAIA/dev/scripts/getgaia.jl' <br/>
-> alias extra='julia /home/stephane/Science/GAIA/dev/scripts/extra.jl'  <br/>
+> alias getgaia='julia $GAIA_ROOT/run/scripts/getgaia.jl' <br/>
+> alias extra='julia $GAIA_ROOT/run/scripts/extra.jl'  <br/>
+
+To get an help on these commands you can use:
+> getgaia -h
+> extra -h
+
+getgaia is a wrapper to download easily GAIA data using sky coordinates (RA, Dec or l,b) or a name resolver.
+
+To extract the stellar clusters towards NGC 2682 (off-centered for testing) we use the votable included in the Extra package.
+> extra $GAIA_ROOT/run/notebooks/data/ngc2682.vot -o
