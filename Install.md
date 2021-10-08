@@ -13,10 +13,10 @@
 
 
 **Python module**s: matplotlib, astropy, astroquery, scipy
-> pip3 install astropy
-> pip3 install matplotlib
-> pip3 install astroquery
-> pip3 install scipy
+> pip3 install astropy <br/>
+> pip3 install matplotlib <br/>
+> pip3 install astroquery <br/>
+> pip3 install scipy <br/>
 
 
 **Setup the environment variable**
