@@ -1,1 +1,1 @@
-# Quickstart
+Once you have [installed the Extra package](Install)
