@@ -8,12 +8,11 @@
 > git clone https://github.com/bosscha/gaia-shock run
 
 
-Install julia. Go there: [julia](https://julialang.org/downloads/) . The module was tested up to julia version 1.6.2
-Ubuntu:
+**Install julia**. Go there: [julia](https://julialang.org/downloads/) . The module was tested up to julia version 1.6.2
 > sudo apt install julia
 
 
-Python modules: matplotlib, astropy, astroquery, scipy
+**Python module**s: matplotlib, astropy, astroquery, scipy
 
 Ubuntu:
 > pip3 install astropy
@@ -27,7 +26,6 @@ Setup the environment variable
 
 Go to GAIA_ROOT
 > cd $GAIA_ROOT
-
 
 Install the julia packages
 > julia $GAIA_ROOT/run/src/install.jl
