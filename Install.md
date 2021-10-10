@@ -13,10 +13,10 @@
 
 
 **Python module**s: matplotlib, astropy, astroquery, scipy
-> pip3 install astropy <br/>
-> pip3 install matplotlib <br/>
-> pip3 install astroquery <br/>
-> pip3 install scipy <br/>
+> python3 -m pip install astropy <br/>
+> python3 -m pip install matplotlib <br/>
+> python3 -m pip install astroquery <br/>
+> python3 -m pip install scipy <br/>
 
 **Install the julia packages** for Extra:
 > julia $GAIA_ROOT/run/src/install.jl
