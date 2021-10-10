@@ -18,7 +18,7 @@ sudo apt install julia
 
 
 **Python module**s: matplotlib, astropy, astroquery, scipy
-'''
+```
 python3 -m pip install astropy 
 python3 -m pip install matplotlib 
 python3 -m pip install astroquery 
