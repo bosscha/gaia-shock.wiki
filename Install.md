@@ -26,5 +26,6 @@ python3 -m pip install scipy <br/>
 ```
 
 **Install the julia packages** for Extra:
-> julia $GAIA_ROOT/run/src/install.jl
-
+```
+julia $GAIA_ROOT/run/src/install.jl
+``` 
