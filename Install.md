@@ -11,7 +11,7 @@ export GAIA_ROOT=$(pwd)
 git clone https://github.com/bosscha/gaia-shock run 
 ```
 
-**Install julia**. [Go there](https://julialang.org/downloads/) if you want to install from the official  Julia  page. **Extra** was tested up to julia version 1.6.2
+**Install julia**. [Go here](https://julialang.org/downloads/) if you want to install from the official  Julia  page. **Extra** was tested up to julia version 1.6.2
 ``` 
 sudo apt install julia
 ``` 
@@ -29,3 +29,5 @@ python3 -m pip install scipy <br/>
 ```
 julia $GAIA_ROOT/run/src/install.jl
 ``` 
+
+Note that this method is working for **Macos** and other flavors of **Linux** by only adapting the Julia installation.
