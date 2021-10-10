@@ -1,9 +1,10 @@
 ## Linux (ubuntu)
 
 **Create main directory**, gaia e.g. and cd there.
+```
 > mkdir gaia ; cd gaia <br/>
 > export GAIA_ROOT=$(pwd) <br/>
-
+```
 
 **Clone the gaia-shock project**
 > git clone https://github.com/bosscha/gaia-shock run <br/>
