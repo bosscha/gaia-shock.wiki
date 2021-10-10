@@ -1,6 +1,6 @@
 ## Linux (ubuntu)
 
-**Create main directory**, gaia e.g. and cd there.
+**Create the main directory**
 ```
 mkdir gaia ; cd gaia
 export GAIA_ROOT=$(pwd) 
