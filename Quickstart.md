@@ -20,7 +20,8 @@ To extract the stellar clusters towards **NGC 2682** (off-centered for testing) 
 extra $GAIA_ROOT/run/data/ngc2682.vot -o
 ```
 
-If you want to download the GAIA data (EDR3) in a conesearch of 3 degrees towards **NGC 188** you can do:
+If you want to download the GAIA data (EDR3) in a conesearch of 3 degrees towards **NGC 188** and then extract the stellar clusters:
 ```
-getgaia -f "NGC188" --resolv --fov 3
+getgaia -f "NGC 188" --resolv --fov 3
+extract "NGC 188-3.0deg.vot" -o
 ```
