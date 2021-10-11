@@ -1,1 +1,1 @@
-**EXTRA**cting Stellar Clusters in GAIA data
+**EXTRA**cting Stellar Clusters with GAIA data
