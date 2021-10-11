@@ -8,8 +8,8 @@ alias extra='julia $GAIA_ROOT/run/scripts/extra.jl'
 
 To get an help on these commands you can use:
 ```
-> getgaia -h 
-> extra -h   
+getgaia -h 
+extra -h   
 ```
 
 **getgaia** is a wrapper to download easily GAIA data using sky coordinates (RA, Dec or l,b) or a name resolver. <br/>
