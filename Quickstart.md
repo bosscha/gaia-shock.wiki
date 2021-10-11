@@ -7,7 +7,7 @@ alias extra='julia $GAIA_ROOT/run/scripts/extra.jl'
 ```
 
 To get an help on these commands you can use:
-```julia
+```
 getgaia -h 
 extra -h   
 ```
