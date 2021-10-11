@@ -7,10 +7,10 @@ alias extra='julia $GAIA_ROOT/run/scripts/extra.jl'
 ```
 
 To get an help on these commands you can use:
-```
+```julia
 getgaia -h 
 extra -h   
-```julia
+```
 
 **getgaia** is a wrapper to download easily GAIA data using sky coordinates (RA, Dec or l,b) or a name resolver. <br/>
 **extra** is a wrapper to extract the stellar cluster candidates from a GAIA votable (EDR3).
