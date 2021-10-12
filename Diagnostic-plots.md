@@ -1,1 +1,1 @@
-# Diagnostic plots
+Information about the plots produced by **Extra**
