@@ -1,6 +1,6 @@
 Examples of stellar clusters found by Extra
 
-# Table of Contents
+## Examples of stellar clusters found by Extra
 1. [ASCC 113](#ASCC-113)
 
 ## ASCC 113
