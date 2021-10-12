@@ -2,9 +2,9 @@ Examples of stellar clusters found by Extra
 
 ## Examples of stellar clusters found by Extra
 1. [ASCC 113](#ASCC-113)
-2. [ASCC 113](#ASCC-2477)
-3. [ASCC 113](#NGC-2682)
-4. [ASCC 113](#NGC-3532)
+2. [NGC 2477](#NGC-2477)
+3. [NGC 2682](#NGC-2682)
+4. [NGC 3532](#NGC-3532)
 
 ## ASCC 113
 ![ASCC 113](https://github.com/bosscha/gaia-shock/blob/master/data/ASCC%20113-3.3deg.vot.1.cluster.png)
