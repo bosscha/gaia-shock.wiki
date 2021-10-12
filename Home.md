@@ -13,4 +13,4 @@ Documentation about **Extra**, the tool to extract stellar clusters in GAIA data
 
 
 
-**Keywords**: stellar cluster, open cluster, globular cluster, Gaia, extraction, 
+**Keywords**: stellar clusters, open clusters, globular clusters, Gaia, extraction, 
