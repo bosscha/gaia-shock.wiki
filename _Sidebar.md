@@ -2,7 +2,7 @@
 * [Requirements](Requirements)
 * [Install](Install)
 * [Quickstart](Quickstart)
-* [Configuration for extra](Configuration)
+* [Configuration for Extra](Configuration)
 * [Diagnostic plots](Diagnostic)
 * [Issues](Issues)
 * [Releases](Releases)
