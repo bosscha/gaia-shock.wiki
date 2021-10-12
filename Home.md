@@ -1,11 +1,11 @@
 # Wiki of the astronomical Extra tool 
 
-Documentation about **Extra**, the tool to extract stellar clusters in GAIA data.
+Documentation about **Extra**, the tool to extract stellar clusters in GAIA data. In short, Extra uses  8-folded parameters (spatial, velocity, magnitude/color)  of the GAIA data to extract using a **DBSCAN** clustering algorithm with an optimization of the DBSCAN parameters and the weighting of the data to find stellar clusters in a GAIA dataset. The optimization is performed with a **MCMC approach**, here an Approximate Bayesian Computation with a specific metric on the selected stellar clusters.
 
 * [Requirements](Requirements)
 * [Installation](Install) of **Extra**
 * [Quickstart](Quickstart)
-* [Configuration](Configuration) keywords for **extra**.
+* [Configuration](Configuration) keywords for **Extra**.
 * [Issues](Issues)
 * [Releases](Releases)
 * [Examples](Examples) of stellar clusters extracted by **Extra**.
