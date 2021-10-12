@@ -3,5 +3,10 @@
 Documentation about **Extra**, the tool to extract stellar clusters in GAIA data.
 
 * [Requirements](Requirements)
-
+* [Installation](Install) of **Extra**
+* [Quickstart](Quickstart)
+* [Configuration](Configuration) for extra
+* [Issues](Issues)
+* [Releases](Releases)
+* [Examples](Examples)
 
