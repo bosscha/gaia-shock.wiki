@@ -12,7 +12,7 @@ getgaia -h
 extra -h   
 ```
 
-**getgaia** is a wrapper to download easily GAIA data using sky coordinates (RA, Dec or l,b) or a name resolver. <br/>
+**getgaia** is a wrapper to download easily Gaia data using sky coordinates (RA, Dec or l,b) or a name resolver. <br/>
 **extra** is a wrapper to extract the stellar cluster candidates from a GAIA votable (EDR3).
 
 To extract the stellar clusters towards **NGC 2682** (off-centered for testing) we use the votable included in the Extra package.
