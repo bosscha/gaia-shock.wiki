@@ -1,5 +1,3 @@
-Examples of stellar clusters found by Extra
-
 ## Examples of stellar clusters found by Extra
 1. [ASCC 113](#ASCC-113)
 2. [NGC 2477](#NGC-2477)
