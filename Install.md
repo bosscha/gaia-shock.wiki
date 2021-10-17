@@ -30,4 +30,4 @@ python3 -m pip install scipy <br/>
 julia $GAIA_ROOT/run/src/install.jl
 ``` 
 
->Note that this method is working for **Macos** and other flavors of **Linux** by only adapting the Julia installation.
+> Note that this method is working for **Macos** and different flavors of **Linux** modulo the Julia installation.
