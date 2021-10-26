@@ -1,6 +1,8 @@
 Information about the plots produced by **Extra**
 
 3 different types of plots are produced for one cycle of the optimization:
-* {name}.cluster.{cycle}.png 
-* {name}.mcmc.{cycle}.png
-* {name}.raw.{cycle}.png
+1. name}.cluster.{cycle}.png 
+2. {name}.mcmc.{cycle}.png
+3. {name}.raw.{cycle}.png
+
+[ASCC 113](#ASCC-113)
