@@ -1,7 +1,7 @@
 Information about the plots produced by **Extra**
 
 3 different types of plots are produced per cycle of the optimization:
-1. [(name}.cluster.{cycle}.png](#cluster) 
+1. [{name}.cluster.{cycle}.png](#cluster) 
 2. [{name}.mcmc.{cycle}.png](#mcmc)
 3. [{name}.raw.{cycle}.png](#raw)
 
@@ -10,6 +10,7 @@ Main astrophysical representations and parameters derived from the extracted ste
 
 
 ## MCMC<a name="mcmc"></a>
-
+Evolution (Markov chain) of the parameters during the MCMC optimization.
 
 ## Raw<a name="raw"></a>
+Comparison of the extracted stellar cluster with the field stars.
