@@ -4,7 +4,20 @@ Information about the plots produced by **Extra**
 1. (name}.cluster.{cycle}.png [here](##here)
 2. {name}.mcmc.{cycle}.png
 3. {name}.raw.{cycle}.png
-
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
+g
 
 ## here
 gogo
