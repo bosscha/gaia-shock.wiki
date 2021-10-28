@@ -12,6 +12,7 @@ Main astrophysical representations and parameters derived from the extracted ste
 * Vradial disp.: Radial velocity dispersion, not all stars have a measurements.
 * Vl, Vb disp.: Velocity dispersion along the l,b projections.
 * X,Y,Z disp.: Dispersion along the axes X,Y and Z. The orthonormal referential XYZ is built such as X is the axis pointing towards the center of the field ("distance"), YZ is the tangential plane on the sky with Y along the galactic longitude l and Z along the galactic latitude b.
+* Vradial : Median value of the available radial velocity.
 
 
 
