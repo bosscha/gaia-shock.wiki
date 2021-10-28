@@ -18,6 +18,7 @@ Main astrophysical representations and parameters derived from the extracted ste
 * l, b : Median value of the galactic longitude l and latitude b.
 * Distance : Median value of the distance.
 * N stars : Number of stars in the stellar cluster extracted.
+* XG, YG, ZG : Galactic coordinates with XG pointing from the galactic center towards us. The Sun is assumed to be at a distance of 8340 pc of the galactic center and at a height of 25 pc above the galactic plane.
 
 
 
