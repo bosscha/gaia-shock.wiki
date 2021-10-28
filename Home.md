@@ -10,7 +10,7 @@ Documentation about **Extra**, the tool to extract stellar clusters in Gaia data
 * [Diagnostic plots](Diagnostic-plots)
 * [Issues](Issues)
 * [Releases](Releases)
-* [Examples](Examples) of stellar clusters extracted by **Extra**.
+* [Examples](Examples) of stellar clusters extracted with **Extra**.
 
 
 
