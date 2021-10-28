@@ -8,6 +8,11 @@ Information about the plots produced by **Extra**
 ## Cluster<a name="cluster"></a>
 Main astrophysical representations and parameters derived from the extracted stellar cluster at a given cycle.
 
+**Parameters**:
+* Vradial disp.: Radial velocity dispersion, not all stars have a measurements.
+* Vl, Vb disp.: Velocity dispersion along the l,b projections.
+
+
 
 ## MCMC<a name="mcmc"></a>
 Evolution (Markov chain) of the parameters during the MCMC optimization.
