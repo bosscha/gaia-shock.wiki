@@ -26,6 +26,12 @@ Main astrophysical representations and parameters derived from the extracted ste
 
 ## MCMC<a name="mcmc"></a>
 Evolution (Markov chain) of the parameters during the MCMC optimization.
+![MCMC](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.mcmc.png)
+
+[Top](#top)
 
 ## Raw<a name="raw"></a>
 Comparison of the extracted stellar cluster with the field stars.
+![raw](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.raw.png)
+
+[Top](#top)
