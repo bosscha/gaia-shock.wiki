@@ -8,7 +8,6 @@ Information about the plots produced by **Extra**
 ## Cluster<a name="cluster"></a>
 Main astrophysical representations and parameters derived from the extracted stellar cluster at a given cycle.
 ![cluster](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.cluster.png)
-[Top](#top)
 
 **Parameters**:
 * Vradial disp.: Radial velocity dispersion, not all stars have a measurements.
@@ -22,7 +21,7 @@ Main astrophysical representations and parameters derived from the extracted ste
 * N stars : Number of stars in the stellar cluster extracted.
 * XG, YG, ZG : Galactic coordinates with XG pointing from the galactic center towards us. The Sun is assumed to be at a distance of 8340 pc from the galactic center and at a height of 25 pc above the galactic plane.
 
-
+[Top](#top)
 
 
 ## MCMC<a name="mcmc"></a>
