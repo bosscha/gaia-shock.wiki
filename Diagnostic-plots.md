@@ -7,6 +7,8 @@ Information about the plots produced by **Extra**
 
 ## Cluster<a name="cluster"></a>
 Main astrophysical representations and parameters derived from the extracted stellar cluster at a given cycle.
+![cluster](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.cluster.png)
+[Top](#top)
 
 **Parameters**:
 * Vradial disp.: Radial velocity dispersion, not all stars have a measurements.
