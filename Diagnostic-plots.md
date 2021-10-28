@@ -10,9 +10,15 @@ Main astrophysical representations and parameters derived from the extracted ste
 
 **Parameters**:
 * Vradial disp.: Radial velocity dispersion, not all stars have a measurements.
-* Vl, Vb disp.: Velocity dispersion along the l,b projections.
+* Vl, Vb disp.: Velocity dispersion along the galactic l,b projections.
 * X,Y,Z disp.: Dispersion along the axes X,Y and Z. The orthonormal referential XYZ is built such as X is the axis pointing towards the center of the field ("distance"), YZ is the tangential plane on the sky with Y along the galactic longitude l and Z along the galactic latitude b.
 * Vradial : Median value of the available radial velocity.
+* Vl, Vb : Median value of the velocity along the galactic l,b projections.
+* RA, Dec : Median value of the Right Ascension and Declination.
+* l, b : Median value of the galactic longitude l and latitude b.
+* Distance : Median value of the distance.
+* N stars : Number of stars in the stellar cluster extracted.
+
 
 
 
