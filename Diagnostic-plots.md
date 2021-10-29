@@ -36,9 +36,9 @@ Evolution (Markov chain) of the parameters during the MCMC optimization.
 **Parameters**:
 * **Qc** : Evolution of the concentration metric (median,dispersion) along the stellar cluster realizations.
 * **Qn** : Evolution of the richness (star number) metric (median,dispersion) along the stellar cluster realizations.
-* **Whrd** : Magnitude/Color weight optimized for the DBSCAN.
-* **Wvel** : Velocity weight optimized for the DBSCAN.
-* **W3d** :  Spatial weight optimized for the DBSCAN. 
+* **Whrd** : Magnitude/Color weight optimized to be applied before the DBSCAN.
+* **Wvel** : Velocity weight optimized to be applied before the DBSCAN.
+* **W3d** :  Spatial weight optimized to be applied before the DBSCAN. 
 * **min_clus** : minimum_cluster parameter optimized for the DBSCAN.
 * **min_neigh** : minimum_neighbor parameter optimized for the DBSCAN.
 * **ϵ** : epsilon parameter optimized for the DBSCAN.
