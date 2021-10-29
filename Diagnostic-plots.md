@@ -34,8 +34,8 @@ Main astrophysical representations and parameters derived from the extracted ste
 Evolution (Markov chain) of the parameters during the MCMC optimization.
 ![MCMC](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.mcmc.png)
 **Parameters**:
-* Qc : Evolution of the concentration metric (median,dispersion) along the stellar cluster realizations.
-* Qn : Evolution of the richness (star number) metric (median,dispersion) along the stellar cluster realizations.
+* **Qc** : Evolution of the concentration metric (median,dispersion) along the stellar cluster realizations.
+* **Qn** : Evolution of the richness (star number) metric (median,dispersion) along the stellar cluster realizations.
 [Top](#top)
 
 ## Raw<a name="raw"></a>
