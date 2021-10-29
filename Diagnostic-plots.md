@@ -43,11 +43,19 @@ Evolution (Markov chain) of the parameters during the MCMC optimization.
 * **min_neigh** : minimum_neighbor parameter optimized for the DBSCAN.
 * **ϵ** : epsilon parameter optimized for the DBSCAN.
 * **votable** : votable filename with the cycle number extension.
+* **Offset** : offset between the sky position of the stellar cluster and the field center of the Gaia data.
 
 [Top](#top)
 
 ## Raw<a name="raw"></a>
 Comparison of the extracted stellar cluster with the field stars.
 ![raw](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.raw.png)
+**Parameters**:
+* **PC1, PC2, PC3** : Principal Component eigenvalues  for the first, second and third component. The PCA is done on the 8-fold star coordinates (spatial, velocity, magnitude/color).
+* **Edge ratio (m) and (g)**: maximum value and average of the star positions relative to the conesearch limit. It may overpass the value 1.0 because of the approximate computation of the limit of the conesearch.
+* **Qc** : Concentration meric of the stellar cluster.
+* **Cycle** : Cycle number.
+* **N stars in the field** : Number total of stars in the Gaia dataset analyzed.
+* **Votable** : Name of the votable file.
 
 [Top](#top)
