@@ -44,7 +44,7 @@ Evolution (Markov chain) of the parameters during the MCMC optimization.
 * **ϵ** : epsilon parameter optimized for the DBSCAN.
 * **votable** : votable filename with the cycle number extension.
 
-[Top](#top3d
+[Top](#top)
 
 ## Raw<a name="raw"></a>
 Comparison of the extracted stellar cluster with the field stars.
