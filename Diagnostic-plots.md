@@ -39,6 +39,10 @@ Evolution (Markov chain) of the parameters during the MCMC optimization.
 * **Whrd** : Magnitude/Color weight optimized for the DBSCAN.
 * **Wvel** : Velocity weight optimized for the DBSCAN.
 * **W3d** :  Spatial weight optimized for the DBSCAN. 
+* **min_clus** : minimum_cluster parameter optimized for the DBSCAN.
+* **min_neigh** : minimum_neighbor parameter optimized for the DBSCAN.
+* **ϵ** : epsilon parameter optimized for the DBSCAN.
+* **votable** : votable filename with the cycle number extension.
 [Top](#top3d
 
 ## Raw<a name="raw"></a>
