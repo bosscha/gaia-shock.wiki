@@ -19,7 +19,7 @@ Main astrophysical representations and parameters derived from the extracted ste
 * Distance : Median value of the distance.
 * N stars : Number of stars in the stellar cluster extracted.
 * XG, YG, ZG : Galactic coordinates with XG pointing from the galactic center towards us. The Sun is assumed to be at a distance of 8340 pc from the galactic center and at a height of 25 pc above the galactic plane.
-* Edge ratio (m) and (g): median value and maximum of the position of stars relative to the conesearch limit. It may overpass the value 1.0 because of the approximate estimation of the limit of the conesearch.
+* Edge ratio (m) and (g): maximum value and average of the position of stars relative to the conesearch limit. It may overpass the value 1.0 because of the approximate computation of the limit of the conesearch.
 
 [Top](#top)
 
