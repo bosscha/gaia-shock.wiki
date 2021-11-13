@@ -31,3 +31,4 @@ julia $GAIA_ROOT/run/src/install.jl
 ``` 
 
 > Note that this method is working for **macOS** and different flavors of **Linux** modulo the Julia installation.
+> Note2: You may need to repeat the last step if you have a problem of pyimport.
