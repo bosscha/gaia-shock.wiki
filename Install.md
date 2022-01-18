@@ -11,7 +11,7 @@ export GAIA_ROOT=$(pwd)
 git clone https://github.com/bosscha/gaia-shock run 
 ```
 
-**Install julia**. [Go here](https://julialang.org/downloads/) if you want to install from the official  Julia  page. **Extra** was tested up to julia version 1.6.2
+**Install julia**. [Go here](https://julialang.org/downloads/) if you want to install from the official  Julia  page. Check here for the julia verson required for **Extra**.
 ``` 
 sudo apt install julia
 ``` 
