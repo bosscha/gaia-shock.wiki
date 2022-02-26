@@ -1,6 +1,6 @@
 ## Examples of stellar clusters extracted by Extra
 
-1. [Alessi 6](#Alessi 6)
+1. [Alessi 6](#Alessi-6)
 2. [NGC 2477](#NGC-2477)
 3. [NGC 2682](#NGC-2682)
 4. [NGC 3532](#NGC-3532)
