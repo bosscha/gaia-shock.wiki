@@ -7,6 +7,7 @@
 5. [Ruprecht 145](#Ruprecht-145)
 
 ## Alessi 6
+![Alessi 6](https://github.com/bosscha/gaia-shock/blob/v1.5.3/data/Alessi%206-3.9deg.vot.3.cluster.png)
 [Top](#top)
 
 ## NGC 2477
