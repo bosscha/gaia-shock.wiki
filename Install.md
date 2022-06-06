@@ -23,8 +23,9 @@ python3 -m pip install astropy
 python3 -m pip install matplotlib 
 python3 -m pip install astroquery 
 python3 -m pip install scipy 
+python3 -m pip install gaiadr3-zeropoint
 ```
-
+**Note:** The zero point correction for Gaia is installed using https://gitlab.com/icc-ub/public/gaiadr3_zeropoint
 **Install the julia packages** for Extra:
 ```
 julia $GAIA_ROOT/run/src/install.jl
