@@ -4,6 +4,7 @@ Information about the plots produced by **Extra**
 1. [{name}.cluster.{cycle}.png](#cluster) 
 2. [{name}.mcmc.{cycle}.png](#mcmc)
 3. [{name}.raw.{cycle}.png](#raw)
+4. [{name}.astrom.{cycle}.png](#astrom)
 
 ## Cluster<a name="cluster"></a>
 Main astrophysical representations and parameters derived from the extracted stellar cluster at a given cycle.
@@ -59,3 +60,5 @@ Comparison of the extracted stellar cluster with the field stars.
 * **Votable** : Name of the votable file.
 
 [Top](#top)
+
+## Astrom<a name="astrom"></a>
