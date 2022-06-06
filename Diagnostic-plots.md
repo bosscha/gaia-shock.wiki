@@ -63,4 +63,5 @@ Comparison of the extracted stellar cluster with the field stars.
 
 ## Astrom<a name="astrom"></a>
 Astrometric plots of a selected candidate cluster (cycle)
+![raw](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.astrom.png)
 [Top](#top)
