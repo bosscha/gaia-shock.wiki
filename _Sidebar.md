@@ -3,7 +3,7 @@
 * [Install](Install)
 * [Quickstart](Quickstart)
 * [Optimization](Optimization)
-* [Configuration file](Configuration)
+* [Configuration files](Configuration)
 * [Diagnostic plots](Diagnostic-plots)
 * [Issues](Issues)
 * [Releases](Releases)
