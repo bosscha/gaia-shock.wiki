@@ -6,7 +6,7 @@ Documentation about **Extra**, the tool to extract stellar clusters in Gaia data
 * [Installation](Install) of **Extra**
 * [Quickstart](Quickstart)
 * [Optimization](Optimization)
-* [Configuration](Configuration-files) keywords for **Extra**.
+* [Configuration files](Configuration-files) for **extra** and **build**
 * [Diagnostic plots](Diagnostic-plots)
 * [Issues](Issues)
 * [Releases](Releases)
