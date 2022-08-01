@@ -4,6 +4,7 @@ It can be very handy to create aliases:
 ```
 alias getgaia='julia $GAIA_ROOT/run/scripts/getgaia.jl' 
 alias extra='julia $GAIA_ROOT/run/scripts/extra.jl'  
+alias build='julia $GAIA_ROOT/run/scripts/build.jl' 
 ```
 
 To get an help on these commands you can use:
