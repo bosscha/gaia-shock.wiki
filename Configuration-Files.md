@@ -8,4 +8,12 @@ Hereafter are shown examples of different kind to use etra or build.
 
 Here is the meaning of the fields which can be used in a configuration file for the extraction (option -m). The default values are set in that [example file](https://github.com/bosscha/gaia-shock/blob/master/template/default.ext).
 
+1. [Standard](#standard)
+2. [Fast](#fast)
+3. [No optimization](#no-optimization)
+
 **Build**
+
+1. [Reprocessing](#reprocess)
+2. [Random fields](#random)
+3. [Gridding](#grid)
