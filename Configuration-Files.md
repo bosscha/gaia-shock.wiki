@@ -5,6 +5,7 @@ The script **build** uses a configuration file (TOML syntax) to perform various 
 Hereafter are shown examples of different kind to use etra or build.
 
 **Extra**
+
 Here is the meaning of the fields which can be used in a configuration file for the extraction (option -m). The default values are set in that [example file](https://github.com/bosscha/gaia-shock/blob/master/template/default.ext).
 
 **Build**
