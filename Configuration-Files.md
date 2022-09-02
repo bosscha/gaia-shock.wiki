@@ -1,6 +1,6 @@
 Configuration fields used by **extra** for the extraction of stellar clusters. Extraction with and without optimization use the same configuration file.
 
-The script **build** uses a configuration file (TOML syntax) to perform various tasks.
+The script **build** uses a configuration file ([TOML syntax](https://toml.io/en/)) to perform various tasks.
 
 Hereafter are shown examples of different kind to use etra or build.
 
