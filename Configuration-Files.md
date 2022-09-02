@@ -17,3 +17,4 @@ Here is the meaning of the fields which can be used in a configuration file for 
 1. [Reprocessing](#reprocess)
 2. [Random fields](#random)
 3. [Gridding](#grid)
+4. [Merge](#merge)
