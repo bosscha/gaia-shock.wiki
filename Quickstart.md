@@ -28,7 +28,7 @@ getgaia -f "NGC 188" --resolv --rad 3
 extra "NGC 188-3.0deg.vot" -o
 ```
 
-Example of use of build for reprocessing extra results:
+Example of build for reprocessing extra results:
 ```
 build reprocess.bld
 ```
