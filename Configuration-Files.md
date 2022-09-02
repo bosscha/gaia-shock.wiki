@@ -22,6 +22,33 @@ Here is the meaning of the fields which can be used in a configuration file for 
 ### Reprocessing<a name="reprocess"></a>
 
 To reprocess a result file of Extra, typically to recenter the extraction of offset clusters by downloading the Gaia data on top of the cluster position. The reprocessing can be fully parameterized through the extra configuration file.
+```
+build reprocess.bld
+```
+Example for reprocess.bld file:
+```
+## example of build parameter files
+## TOML syntax
+
+## General settings
+[general]
+optimization = "yes"            # optimization or not needed. Acordingly information is provided.
+getvot = "yes"                  # download the votable
+rmvot = "yes"                   # remov or not the votable
+catalog = "catalog.csv"         # catalog filename with the needed fields
+
+wdir = "./test"                     # working directory
+# votdir = "pathtovotdirectory"  # optional
+
+
+## reprocess settings
+[reprocess]
+optsol = "optsol-tot.csv"        # optimization solutions to be applied with the necessary fields
+extrafile = "reprocess.ext"          # setting file for extra
+radius = 2.0
+tol = 0.2
+
+```
 
 ### Random fields<a name="random"></a>
 
