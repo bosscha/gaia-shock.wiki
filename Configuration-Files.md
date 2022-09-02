@@ -21,8 +21,8 @@ Here is the meaning of the fields which can be used in a configuration file for 
 
 ### Reprocessing<a name="reprocess"></a>
 
-## Random fields<a name="random"></a>
+### Random fields<a name="random"></a>
 
-## Grid fields<a name="grid"></a>
+### Grid fields<a name="grid"></a>
 
-## Merging<a name="merge"></a>
+### Merging<a name="merge"></a>
