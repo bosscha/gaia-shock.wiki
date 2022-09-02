@@ -33,4 +33,4 @@ Example of build for reprocessing extra results:
 build reprocess.bld
 ```
 
-See for an example of reprocess.bld configuration file.
+See [here](https://github.com/bosscha/gaia-shock/wiki/Configuration-files) for an example of reprocess.bld configuration file.
