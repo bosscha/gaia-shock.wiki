@@ -21,6 +21,8 @@ Here is the meaning of the fields which can be used in a configuration file for 
 
 ### Reprocessing<a name="reprocess"></a>
 
+To reprocess a result file of Extra, typically to recenter the extraction of offset clusters by downloading the Gaia data on top of the cluster position. The reprocessing can be fully parameterized through the extra configuration file.
+
 ### Random fields<a name="random"></a>
 
 ### Grid fields<a name="grid"></a>
