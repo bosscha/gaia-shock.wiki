@@ -48,7 +48,7 @@ radius = 2.0                     # radius size in degree for the Gaia field
 tol = 0.2                        # tolerance value for the Gaia data
 ```
 
-[Top](top)
+[Top](#top)
 
 ### Random fields<a name="random"></a>
 
