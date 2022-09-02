@@ -46,7 +46,6 @@ optsol = "optsol-tot.csv"        # optimization solutions to be applied with the
 extrafile = "reprocess.ext"      # configuration file for extra
 radius = 2.0                     # radius size in degree for the Gaia field
 tol = 0.2                        # tolerance value for the Gaia data
-
 ```
 
 ### Random fields<a name="random"></a>
