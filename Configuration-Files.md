@@ -34,19 +34,18 @@ Example for reprocess.bld file (name is free)
 [general]
 optimization = "yes"            # optimization or not needed. Acordingly information is provided.
 getvot = "yes"                  # download the votable
-rmvot = "yes"                   # remov or not the votable
-catalog = "catalog.csv"         # catalog filename with the needed fields
+rmvot = "yes"                   # remove or not the votable
 
-wdir = "./test"                     # working directory
+wdir = "./test"                  # working directory
 # votdir = "pathtovotdirectory"  # optional
 
 
 ## reprocess settings
 [reprocess]
 optsol = "optsol-tot.csv"        # optimization solutions to be applied with the necessary fields
-extrafile = "reprocess.ext"          # setting file for extra
-radius = 2.0
-tol = 0.2
+extrafile = "reprocess.ext"      # configuration file for extra
+radius = 2.0                     # radius size in degree for the Gaia field
+tol = 0.2                        # tolerance value for the Gaia data
 
 ```
 
