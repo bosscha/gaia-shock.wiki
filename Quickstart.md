@@ -27,3 +27,10 @@ If you want to download the Gaia data (DR3) in a conesearch of 3 degrees towards
 getgaia -f "NGC 188" --resolv --rad 3
 extra "NGC 188-3.0deg.vot" -o
 ```
+
+Example of use of build for reprocessing extra results:
+```
+build reprocess.bld
+```
+
+See for an example of reprocess.bld configuration file.
