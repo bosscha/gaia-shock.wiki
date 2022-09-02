@@ -25,7 +25,7 @@ To reprocess a result file of Extra, typically to recenter the extraction of off
 ```
 build reprocess.bld
 ```
-Example for reprocess.bld file:
+Example for reprocess.bld file (name is free)
 ```
 ## example of build parameter files
 ## TOML syntax
