@@ -75,5 +75,5 @@ criteria to match with the cluster.
 [Top](#top)
 
 ## Isochrone<a name="isochrone"></a>
-Isochrone fitting  of a selected candidate cluster (cycle)
+Isochrone fitting  of a selected candidate cluster (cycle).
 [Top](#top)
