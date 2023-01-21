@@ -17,8 +17,8 @@
 [Top](#top)
 
 ## NGC 2682
-![NGC 2682](https://github.com/bosscha/gaia-shock/blob/master/data/NGC%202682-1.0deg.vot.0.cluster.png)
-![NGC 2682 full](https://github.com/bosscha/gaia-shock/blob/master/data/NGC%202682-1.0deg.vot.0.tail.png)
+![NGC 2682](https://github.com/bosscha/gaia-shock/blob/master/data/NGC%202682-3.0deg.vot.1.cluster.png)
+![NGC 2682 full](https://github.com/bosscha/gaia-shock/blob/master/data/NGC%202682-3.0deg.vot.1.tail.png)
 [Top](#top)
 
 ## NGC 3532
