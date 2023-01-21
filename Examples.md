@@ -7,7 +7,7 @@
 5. [NGC 1662](#NGC-1662)
 
 ## Messier 9
-![Messier 9](https://github.com/bosscha/gaia-shock/blob/v1.5.3/data/Alessi%206-3.9deg.vot.3.cluster.png)
+![Messier 9](https://github.com/bosscha/gaia-shock/blob/master/data/M39-4.0deg.vot.0.cluster.png)
 [Top](#top)
 
 ## NGC 2477
