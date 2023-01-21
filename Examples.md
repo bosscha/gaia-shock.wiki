@@ -1,13 +1,13 @@
 ## Examples of stellar clusters extracted by Extra
 
-1. [Alessi 6](#Alessi-6)
+1. [Messier 9](#Messier-9)
 2. [NGC 2477](#NGC-2477)
 3. [NGC 2682](#NGC-2682)
 4. [NGC 3532](#NGC-3532)
-5. [Ruprecht 145](#Ruprecht-145)
+5. [NGC 1662](#NGC-1662)
 
-## Alessi 6
-![Alessi 6](https://github.com/bosscha/gaia-shock/blob/v1.5.3/data/Alessi%206-3.9deg.vot.3.cluster.png)
+## Messier 9
+![Messier 9](https://github.com/bosscha/gaia-shock/blob/v1.5.3/data/Alessi%206-3.9deg.vot.3.cluster.png)
 [Top](#top)
 
 ## NGC 2477
