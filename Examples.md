@@ -1,4 +1,4 @@
-## Examples of stellar clusters extracted by Extra
+## Examples of stellar clusters (with and w/o tidal tails) extracted by Extra
 
 1. [Messier 9](#Messier-9)
 2. [NGC 2477](#NGC-2477)
