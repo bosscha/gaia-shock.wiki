@@ -12,8 +12,8 @@
 [Top](#top)
 
 ## NGC 2477
-![NGC 2477](https://github.com/bosscha/gaia-shock/blob/master/data/NGC%2477-3.0deg.vot.0.cluster.png)
-![NGC 2477 full](https://github.com/bosscha/gaia-shock/blob/master/data/NGC%2477-3.0deg.vot.0.tail.png)
+![NGC 2477]https://github.com/bosscha/gaia-shock/blob/master/data/NGC%202477-3.0deg.vot.0.cluster.png()
+![NGC 2477 full](https://github.com/bosscha/gaia-shock/blob/master/data/NGC%202477-3.0deg.vot.0.tail.png)
 [Top](#top)
 
 ## NGC 2682
