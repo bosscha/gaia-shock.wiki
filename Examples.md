@@ -8,6 +8,7 @@
 
 ## Messier 9
 ![Messier 9](https://github.com/bosscha/gaia-shock/blob/master/data/M39-4.0deg.vot.0.cluster.png)
+https://github.com/bosscha/gaia-shock/blob/master/data/M39-4.0deg.vot.0.tail.png
 [Top](#top)
 
 ## NGC 2477
