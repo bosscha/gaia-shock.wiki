@@ -1,10 +1,10 @@
 Information about the plots produced by **Extra**
 
 6 different types of plots are produced per cycle of the optimization:
-1. [{name}.cluster.{cycle}.png](#cluster) 
-2. [{name}.mcmc.{cycle}.png](#mcmc)
-3. [{name}.raw.{cycle}.png](#raw)
-4. [{name}.astrom.{cycle}.png](#astrom)
+1. [{name}.cluster.{cycle}.png](#cluster) (**Core**)
+2. [{name}.mcmc.{cycle}.png](#mcmc) (**MCMC**)
+3. [{name}.raw.{cycle}.png](#raw) (**Raw**)
+4. [{name}.astrom.{cycle}.png](#astrom) (**Astrometric**)
 5. [{name}.tail.{cycle}.png](#tail)
 6. [{name}.isochrone.{cycle}.png](#isochrone)
 
