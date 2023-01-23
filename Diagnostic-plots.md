@@ -12,7 +12,7 @@ Note that a Cycle 0 is added by **Extra** as a copy of the cycle with the smalle
 
 ## Cluster<a name="cluster"></a>
 Main astrophysical representations and parameters derived from the extracted stellar cluster at a given cycle.
-![cluster](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.astrom.png)
+![cluster](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.cluster.png)
 **Parameters**:
 * **Vradial disp.**: Radial velocity dispersion, not all stars have a measurements.
 * **Vl, Vb disp.**: Velocity dispersion along the galactic l,b projections.
@@ -37,7 +37,7 @@ Main astrophysical representations and parameters derived from the extracted ste
 
 ## MCMC<a name="mcmc"></a>
 Evolution (Markov chain) of the parameters during the MCMC optimization.
-![MCMC](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.mcmc.png)
+![cluster](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.mcmc.png)
 **Parameters**:
 * **Qc** : Evolution of the concentration metric (median,dispersion) along the stellar cluster realizations.
 * **Qn** : Evolution of the richness (star number) metric (median,dispersion) along the stellar cluster realizations.
@@ -54,7 +54,7 @@ Evolution (Markov chain) of the parameters during the MCMC optimization.
 
 ## Raw<a name="raw"></a>
 Comparison of the extracted stellar cluster with the field stars.
-![raw](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.raw.png)
+![cluster](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.raw.png)
 **Parameters**:
 * **PC1, PC2, PC3** : Principal Component eigenvalues  for the first, second and third component. The PCA is done on the 8-fold star coordinates (spatial, velocity, magnitude/color).
 * **Edge ratio (m) and (g)**: maximum value and average of the star positions relative to the conesearch limit. It may overpass the value 1.0 because of the approximate computation of the limit of the conesearch.
@@ -68,14 +68,17 @@ Comparison of the extracted stellar cluster with the field stars.
 
 ## Astrom<a name="astrom"></a>
 Astrometric plots of a selected candidate cluster (cycle)
-![raw](https://github.com/bosscha/gaia-shock/blob/master/data/LDN%20988e-2.0deg.vot.1.astrom.png)
+![astrom](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.astrom.png)
 [Top](#top)
 
 ## Tail<a name="tail"></a>
 Plots of a full solution (step1+step2) of a selected candidate cluster (cycle). The step 2 includes isolated stars with specific
 criteria to match with the cluster.
+![tail](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.tail.png)
+
 [Top](#top)
 
 ## Isochrone<a name="isochrone"></a>
 Isochrone fitting  of a selected candidate cluster (cycle).
+![isochrone](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.isochrone.png)
 [Top](#top)
