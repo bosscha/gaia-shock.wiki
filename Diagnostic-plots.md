@@ -1,12 +1,14 @@
 Information about the plots produced by **Extra**
 
-4 different types of plots are produced per cycle of the optimization:
+6 different types of plots are produced per cycle of the optimization:
 1. [{name}.cluster.{cycle}.png](#cluster) 
 2. [{name}.mcmc.{cycle}.png](#mcmc)
 3. [{name}.raw.{cycle}.png](#raw)
 4. [{name}.astrom.{cycle}.png](#astrom)
 5. [{name}.tail.{cycle}.png](#tail)
 6. [{name}.isochrone.{cycle}.png](#isochrone)
+
+Note that the Cycle 0 is added by **Extra** as a copy of the cycle with the smallest offset to the field center.
 
 ## Cluster<a name="cluster"></a>
 Main astrophysical representations and parameters derived from the extracted stellar cluster at a given cycle.
