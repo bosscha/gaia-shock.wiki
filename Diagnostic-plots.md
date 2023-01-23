@@ -8,7 +8,7 @@ Information about the plots produced by **Extra**
 5. [{name}.tail.{cycle}.png](#tail)
 6. [{name}.isochrone.{cycle}.png](#isochrone)
 
-Note that the Cycle 0 is added by **Extra** as a copy of the cycle with the smallest offset to the field center.
+Note that a Cycle 0 is added by **Extra** as a copy of the cycle with the smallest offset to the field center.
 
 ## Cluster<a name="cluster"></a>
 Main astrophysical representations and parameters derived from the extracted stellar cluster at a given cycle.
