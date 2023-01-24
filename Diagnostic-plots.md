@@ -71,7 +71,7 @@ Astrometric plots of a selected candidate cluster (cycle)
 ![astrom](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.astrom.png)
 [Top](#top)
 
-## Tail<a name="tail"></a>
+## Tails<a name="tail"></a>
 Plots of a full solution (step1+step2) of a selected candidate cluster (cycle). The step 2 includes isolated stars with specific
 criteria to match with the cluster.
 ![tail](https://github.com/bosscha/gaia-shock/blob/master/data/M41-3.0deg.vot.1.tail.png)
