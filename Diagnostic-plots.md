@@ -6,7 +6,7 @@ Information about the plots produced by **Extra**
 3. [{name}.raw.{cycle}.png](#raw) (**Raw**)
 4. [{name}.astrom.{cycle}.png](#astrom) (**Astrometric**)
 5. [{name}.tail.{cycle}.png](#tail) (**Full, including tails**)
-6. [{name}.isochrone.{cycle}.png](#isochrone)(**Isochrone**)
+6. [{name}.isochrone.{cycle}.png](#isochrone) (**Isochrone**)
 
 Note that a Cycle 0 is added by **Extra** as a copy of the cycle with the smallest offset to the field center.
 
