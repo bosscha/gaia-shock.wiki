@@ -37,3 +37,5 @@ julia $GAIA_ROOT/run/src/install.jl
 ```
 ENV["PYTHON"] = "/usr/bin/python3"
 ```
+
+https://drive.google.com/file/d/1pOJIuUG2GrVI6WjvrYg0V0FTZHShYNYc/view?usp=share_link
