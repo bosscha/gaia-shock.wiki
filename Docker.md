@@ -8,3 +8,5 @@ Alternatively the docker image can be retrieved using:
 ```
 docker push bosscha/gaia
 ```
+
+Here are some examples to use the docker images from the [aliases](https://github.com/bosscha/gaia-shock/tree/master/scripts/alias.sh) provided
