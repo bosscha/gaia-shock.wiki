@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Requirements](Requirements)
 * [Install](Install)
+* [Docker](Docker)
 * [Quickstart](Quickstart)
 * [Optimization](Optimization)
 * [Configuration files](Configuration-files)
