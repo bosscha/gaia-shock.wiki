@@ -33,7 +33,8 @@ julia $GAIA_ROOT/run/src/install.jl
 ``` 
 
 > **Note**: This method is working for **macOS** and different flavors of **Linux** modulo the Julia installation. <br/>
-> **Note2**: You may need to repeat the last step if you have a problem with pyimport by editing first **install.jl** in src/ to specify the python path :<br/>
+
+> **Note2**: You may need to repeat the last step if you have a problem with pyimport by editing first **install.jl** in src/ to specify the python path, especially if you use *venv* :<br/>
 ```
 ENV["PYTHON"] = "/usr/bin/python3"
 ```
